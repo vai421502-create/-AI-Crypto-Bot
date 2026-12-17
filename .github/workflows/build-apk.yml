@@ -1,5 +1,4 @@
 
-name: Build AI Crypto Bot APK
 
 on:
   workflow_dispatch:
@@ -30,4 +29,3 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: AI-Crypto-Bot-APK
-          path: app/build/outputs/apk/debug/*.apk
